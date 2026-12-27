@@ -25,7 +25,7 @@ You     yes. and schedule Tuesday's post for 8:15
 In Claude Code, this installs the skills and the Pluggzy connection together:
 
 ```
-/plugin marketplace add breakcold/pluggzy-linkedin-agent
+/plugin marketplace add ArnaudBelinga/pluggzy-linkedin-agent
 /plugin install pluggzy-linkedin@pluggzy-linkedin
 ```
 
@@ -35,7 +35,7 @@ way, commands may show with a prefix, such as `/pluggzy-linkedin:li-post`.
 **Skills only, no connection:**
 
 ```bash
-git clone https://github.com/breakcold/pluggzy-linkedin-agent.git
+git clone https://github.com/ArnaudBelinga/pluggzy-linkedin-agent.git
 mkdir -p ~/.claude/skills && cp -r pluggzy-linkedin-agent/skills/li-* ~/.claude/skills/
 ```
 
