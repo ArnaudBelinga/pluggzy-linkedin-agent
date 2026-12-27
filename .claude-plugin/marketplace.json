@@ -1,0 +1,14 @@
+{
+  "name": "pluggzy-linkedin",
+  "description": "The Pluggzy LinkedIn agent: 13 skills and the Pluggzy MCP server.",
+  "owner": { "name": "Pluggzy", "url": "https://pluggzy.com" },
+  "plugins": [
+    {
+      "name": "pluggzy-linkedin",
+      "source": "./",
+      "description": "Write, plan, reply and schedule on LinkedIn from Claude. Nothing goes out without your yes.",
+      "category": "productivity",
+      "homepage": "https://pluggzy.com/linkedin"
+    }
+  ]
+}

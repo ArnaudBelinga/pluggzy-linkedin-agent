@@ -1,0 +1,203 @@
+{
+  "version": "2.0",
+  "note": "21 hook formulas, English and French. Line 1 has to work alone, because the feed cuts the post at 'see more' after two or three lines. The examples are invented to show the shape: never reuse their numbers.",
+  "rules": [
+    "One idea per hook.",
+    "Line 2 pays off line 1. It is not more setup.",
+    "Numbers beat adjectives, and every number is real.",
+    "No question in line 1 unless only you could ask it.",
+    "If the hook works under anyone else's name, it is not yours yet.",
+    "In French, write the hook from the idea. Do not translate the English one."
+  ],
+  "hooks": [
+    {
+      "id": 1,
+      "name": "Contrarian Take",
+      "template": "Everyone says {common advice}. After {specific experience}, I think that is wrong.",
+      "example": "Everyone says post daily. I posted 3 times a week for a year and got more leads.",
+      "example_fr": "Tout le monde dit de poster tous les jours. J'ai posté 3 fois par semaine pendant un an et j'ai eu plus de leads.",
+      "use_for": "Taking a position people can argue with.",
+      "trap": "Attacking a belief nobody holds. It has to be common advice."
+    },
+    {
+      "id": 2,
+      "name": "Number Reveal",
+      "template": "I {did thing} for {N} {days/weeks}. Here is what happened.",
+      "example": "I sent 400 cold DMs in 30 days. 11 replied. 2 became clients.",
+      "example_fr": "J'ai envoyé 400 DM à froid en 30 jours. 11 réponses. 2 clients.",
+      "use_for": "Experiments and challenges with a result you can count.",
+      "trap": "Hiding the number further down. It goes in line 1."
+    },
+    {
+      "id": 3,
+      "name": "Mistake Confession",
+      "template": "{Specific cost} is what {one mistake} cost me.",
+      "example": "$18,000 is what not having a contract cost me last March.",
+      "example_fr": "18 000 €. C'est ce que m'a coûté un contrat jamais signé en mars.",
+      "use_for": "Trust. You are the one who looks bad.",
+      "trap": "A fake flaw. 'I care too much' is a brag."
+    },
+    {
+      "id": 4,
+      "name": "Before / After",
+      "template": "{Time ago} I was {low state}. Today I {high state}. The difference was {one thing}.",
+      "example": "18 months ago I wrote proposals at 2am. Today I send them before lunch. One template did it.",
+      "example_fr": "Il y a 18 mois, j'écrivais mes propales à 2h du matin. Aujourd'hui, elles partent avant midi. Un seul template a tout changé.",
+      "use_for": "Showing you walked the road your reader is on.",
+      "trap": "Crediting five things. Name one."
+    },
+    {
+      "id": 5,
+      "name": "The List Promise",
+      "template": "{N} things I wish someone had told me before {milestone}.",
+      "example": "7 things I wish someone had told me before my first hire.",
+      "example_fr": "7 choses que j'aurais aimé savoir avant mon premier recrutement.",
+      "use_for": "Posts people keep for later.",
+      "trap": "Going above 10. Nobody has 15 good ones."
+    },
+    {
+      "id": 6,
+      "name": "Insider Secret",
+      "template": "After {N} years {doing thing}, here is the part nobody puts in the {job posting/course/pitch}.",
+      "example": "After 9 years in agency sales, here is the part nobody puts in the job posting.",
+      "example_fr": "Après 9 ans de vente en agence, voilà ce que personne n'écrit dans l'offre d'emploi.",
+      "use_for": "Takes that rest on real experience.",
+      "trap": "Promising a secret, then saying what everyone knows."
+    },
+    {
+      "id": 7,
+      "name": "The Callout",
+      "template": "If you are still {doing outdated thing}, stop.",
+      "example": "If you are still copying LinkedIn messages into a spreadsheet, stop.",
+      "example_fr": "Si tu copies encore tes messages LinkedIn dans un tableur, arrête.",
+      "use_for": "Short posts with one instruction.",
+      "trap": "Looking down on your own readers."
+    },
+    {
+      "id": 8,
+      "name": "Question Trap",
+      "template": "{Specific scenario with a real cost}. What do you do?",
+      "example": "Your best client wants 40% off or they leave. What do you do?",
+      "example_fr": "Ton meilleur client veut 40 % de remise, sinon il part. Tu fais quoi ?",
+      "use_for": "Getting real answers in the comments.",
+      "trap": "A question with one obvious answer."
+    },
+    {
+      "id": 9,
+      "name": "Story Cold Open",
+      "template": "\"{Line of dialogue}\"\n\n{Who said it, when, and why it mattered}.",
+      "example": "\"We are going with someone cheaper.\"\n\nThe email came 40 minutes after my best proposal of the year.",
+      "example_fr": "« On part avec quelqu'un de moins cher. »\n\nLe mail est arrivé 40 minutes après ma meilleure propale de l'année.",
+      "use_for": "Longer stories.",
+      "trap": "Dialogue nobody would say. Use the real words."
+    },
+    {
+      "id": 10,
+      "name": "The Receipt",
+      "template": "{Screenshot or hard number}. {One sentence of context}.",
+      "example": "3 clients, 11 days, zero calls booked. This is the sequence.",
+      "example_fr": "3 clients, 11 jours, zéro call. Voilà la séquence.",
+      "use_for": "Anything you can prove with a real image.",
+      "trap": "A number with no story, or a screenshot you made up."
+    },
+    {
+      "id": 11,
+      "name": "Myth Bust",
+      "template": "{Popular explanation} is not why {bad outcome} is happening to you.",
+      "example": "The algorithm is not why your posts are dying.",
+      "example_fr": "L'algorithme n'est pas la raison pour laquelle tes posts ne marchent pas.",
+      "use_for": "Changing how people see a problem.",
+      "trap": "Killing the myth and never giving the real cause."
+    },
+    {
+      "id": 12,
+      "name": "The Comparison",
+      "template": "{Expensive option} vs {cheap option}. {Surprising verdict}.",
+      "example": "A $12,000 agency vs a $20 tool and a weekend. The weekend won.",
+      "example_fr": "Une agence à 12 000 € contre un outil à 20 € et un week-end. Le week-end a gagné.",
+      "use_for": "Tool and process posts.",
+      "trap": "An unfair fight. Say what the expensive option does better."
+    },
+    {
+      "id": 13,
+      "name": "Permission Slip",
+      "template": "You are allowed to {thing the reader feels guilty about}.",
+      "example": "You are allowed to turn down work that pays well and makes you miserable.",
+      "example_fr": "Tu as le droit de refuser un client qui paie bien et qui te pourrit la vie.",
+      "use_for": "Reaching people outside your niche.",
+      "trap": "Generic self-care. Tie it to your reader's job."
+    },
+    {
+      "id": 14,
+      "name": "Pattern Interrupt",
+      "template": "{Three words or fewer. Full stop.}",
+      "example": "I got fired.",
+      "example_fr": "Je me suis fait virer.",
+      "use_for": "Stopping the scroll.",
+      "trap": "Using it every week. Once a month at most."
+    },
+    {
+      "id": 15,
+      "name": "The Warning",
+      "template": "{Common practice} is costing you {specific thing they care about}.",
+      "example": "Your 'quick call to align' is costing you six hours a week.",
+      "example_fr": "Ton « petit call pour s'aligner » te coûte six heures par semaine.",
+      "use_for": "People who feel the pain and have not found the cause.",
+      "trap": "Fear with no way out. Give the fix in the same post."
+    },
+    {
+      "id": 16,
+      "name": "Good vs Great",
+      "template": "Good {role} {do X}. Great {role} {do Y}.",
+      "example": "Good salespeople answer the question. Great ones ask why it was asked.",
+      "example_fr": "Un bon commercial répond à la question. Un très bon demande pourquoi on la pose.",
+      "use_for": "Lines people quote.",
+      "trap": "A Y that only means 'try harder'. It must be a different action."
+    },
+    {
+      "id": 17,
+      "name": "Time Anchor",
+      "template": "{Task} used to take me {long time}. It now takes {short time}.",
+      "example": "Clearing my LinkedIn inbox used to take 2 hours. It now takes 15 minutes.",
+      "example_fr": "Vider ma messagerie LinkedIn me prenait 2 heures. Maintenant, 15 minutes.",
+      "use_for": "Tools, systems and automation.",
+      "trap": "A ratio nobody believes, or one you never measured."
+    },
+    {
+      "id": 18,
+      "name": "The Unpopular Rule",
+      "template": "I do not {widely accepted practice}. Ever. Here is why.",
+      "example": "I do not take discovery calls. Ever.",
+      "example_fr": "Je ne fais pas de call découverte. Jamais.",
+      "use_for": "Drawing in the right clients and losing the wrong ones.",
+      "trap": "A rule you break. Someone will say so."
+    },
+    {
+      "id": 19,
+      "name": "Curiosity Gap",
+      "template": "The {superlative} {thing} I ever {verb} {broke the obvious rule}.",
+      "example": "The best hire I ever made failed the interview.",
+      "example_fr": "Mon meilleur recrutement avait raté son entretien.",
+      "use_for": "Making people open the post.",
+      "trap": "Never closing the gap. Pay it off by line 4."
+    },
+    {
+      "id": 20,
+      "name": "The Walk-Away",
+      "template": "I {fired/quit/deleted/cancelled} {valuable thing}. {Result}.",
+      "example": "I fired my highest-paying client in January. Revenue is up 30%.",
+      "example_fr": "J'ai viré mon plus gros client en janvier. Le chiffre a pris 30 %.",
+      "use_for": "Values, with a business result attached.",
+      "trap": "Leaving out what it cost you."
+    },
+    {
+      "id": 21,
+      "name": "The Direct Value",
+      "template": "Here is the exact {artifact} I used to {specific outcome}. Steal it.",
+      "example": "Here is the 4-line message I used to reopen 3 dead deals. Steal it.",
+      "example_fr": "Voilà le message de 4 lignes qui a réveillé 3 deals morts. Sers-toi.",
+      "use_for": "Giving away something useful.",
+      "trap": "Asking for a comment to get it. Put it in the post."
+    }
+  ]
+}

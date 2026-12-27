@@ -1,0 +1,25 @@
+{
+  "name": "pluggzy-linkedin",
+  "version": "1.0.0",
+  "description": "13 skills that run a LinkedIn account: posts, comments, replies, inbox, leads, DMs, weekly plan, carousels, profile score, audits and an English/French humanizer. Works on pasted text, or live through Pluggzy with your approval on every send.",
+  "author": {
+    "name": "Pluggzy",
+    "url": "https://pluggzy.com"
+  },
+  "homepage": "https://pluggzy.com/linkedin",
+  "repository": "https://github.com/breakcold/pluggzy-linkedin-agent",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "linkedin mcp",
+    "linkedin posts",
+    "linkedin inbox",
+    "lead generation",
+    "humanizer",
+    "carousel",
+    "content",
+    "pluggzy"
+  ],
+  "privacyPolicyUrl": "https://pluggzy.com/privacy",
+  "documentationUrl": "https://pluggzy.com/docs"
+}
