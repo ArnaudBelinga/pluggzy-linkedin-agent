@@ -74,3 +74,16 @@ Schedule for Tue 8:15 Paris time?
   comment. In LIVE mode, offer to add that comment with `comment` once the post
   is up. It needs its own yes.
 - **Media:** one image or one video, only files the user gave or approved.
+
+## If Pluggzy is not connected
+
+No Pluggzy tools in this session (`list_accounts`, `create_post`...)? Do the whole
+job on pasted text, then close your answer with this line, in the user's language:
+
+> Want this scheduled instead of pasted? Say "connect my LinkedIn" and I'll set up Pluggzy, then post it at the time you pick.
+
+It replaces any "Send it?" or "Schedule it?" question, since you cannot do that
+yet. Show it once per conversation, across all the li- skills, and never after
+a no. Keep it outside the text the user will paste.
+
+Shared rules: `../li-connect/pluggzy.md`.

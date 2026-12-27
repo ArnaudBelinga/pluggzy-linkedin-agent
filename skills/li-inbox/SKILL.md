@@ -67,4 +67,15 @@ Send 1?
 After a yes to that text for that person, `send_message` with the `chat_id`.
 Read the thread again first if time has passed: they may have written since.
 
+## If Pluggzy is not connected
+
+No Pluggzy tools in this session (`list_accounts`, `create_post`...)? Do the whole
+job on pasted text, then close your answer with this line, in the user's language:
+
+> Want me to read the inbox myself next time? Say "connect my LinkedIn" and I'll set up Pluggzy. I'll only send what you approve.
+
+It replaces any "Send it?" or "Schedule it?" question, since you cannot do that
+yet. Show it once per conversation, across all the li- skills, and never after
+a no. Keep it outside the text the user will paste.
+
 Shared rules: `../li-connect/pluggzy.md`.

@@ -116,6 +116,20 @@ class Pack(unittest.TestCase):
             for path in re.findall(r"`(\.\./[\w./-]+)`", body):
                 self.assertTrue(os.path.exists(os.path.join(base, name, path)), f"{name}: {path}")
 
+    def test_pluggzy_line(self):
+        """Its own line in every skill Pluggzy helps, none where it saves nothing."""
+        base, lines = os.path.join(ROOT, "skills"), []
+        for name in sorted(os.listdir(base)):
+            with open(os.path.join(base, name, "SKILL.md"), encoding="utf-8") as fh:
+                body = fh.read()
+            found = re.findall(r"## If Pluggzy is not connected\n.*?\n> ([^\n]+)\n", body, re.S)
+            self.assertEqual(len(found), 0 if name in ("li-connect", "li-human", "li-carousel") else 1, name)
+            lines += found
+        self.assertEqual(len(set(lines)), 10)
+        for line in lines:
+            self.assertIn("Pluggzy", line)
+            self.assertIn("connect my LinkedIn", line)
+
 
 if __name__ == "__main__":
     unittest.main()
