@@ -49,21 +49,21 @@ that file. Skip it and you will sound like everyone else.
 
 ## The thirteen
 
-| command | what it does | with Pluggzy connected |
-| --- | --- | --- |
-| `/li-connect` | Links your LinkedIn and learns your voice | |
-| `/li-post` | One idea into a post, from [21 hooks](skills/li-post/hooks.json) in English and French | schedules it |
-| `/li-comment` | Comments on other people's posts, nine types, never "Great post!" | finds the posts, posts the comment |
-| `/li-reply` | Sorts the comments under your post, writes the ones that matter | reads the thread, posts the replies |
-| `/li-inbox` | Leads, recruiters, peers, asks, spam, and who has waited longest | reads the inbox, sends the replies |
-| `/li-leads` | Who engaged, who is asking for what you sell, ranked by evidence | searches and builds the list |
-| `/li-dm` | The note, the first message, two follow-ups. Two | reads the profile, sends what you approve |
-| `/li-plan` | What to post this week, when, and who to talk to | plans around what is already queued |
-| `/li-carousel` | Slide copy, then a finished PDF | |
-| `/li-repurpose` | One video or article into a week of posts | schedules them, one yes each |
-| `/li-profile` | A [score out of 100](skills/li-profile/rubric.json), then the rewrite | reads your profile |
-| `/li-audit` | Which posts worked, and what to stop | reads your past posts |
-| `/li-human` | Takes the AI out of a draft, scores what is left | |
+| name | command | what it does | with Pluggzy connected |
+| --- | --- | --- | --- |
+| Final Say | `/li-connect` | Links your LinkedIn, learns your voice, and waits for your yes | |
+| Post Writer | `/li-post` | One idea into a post, from [21 hooks](skills/li-post/hooks.json) in English and French | schedules it |
+| Comment Writer | `/li-comment` | Comments on other people's posts, nine types, never "Great post!" | finds the posts, posts the comment |
+| Reply Writer | `/li-reply` | Sorts the comments under your post, writes the ones that matter | reads the thread, posts the replies |
+| Inbox | `/li-inbox` | Leads, recruiters, peers, asks, spam, and who has waited longest | reads the inbox, sends the replies |
+| Lead Finder | `/li-leads` | Who engaged, who is asking for what you sell, ranked by evidence | searches and builds the list |
+| DM Writer | `/li-dm` | The note, the first message, two follow-ups. Two | reads the profile, sends what you approve |
+| Content Planner | `/li-plan` | What to post this week, when, and who to talk to | plans around what is already queued |
+| Carousel Maker | `/li-carousel` | Slide copy, then a finished PDF | |
+| Repurposer | `/li-repurpose` | One video or article into a week of posts | schedules them, one yes each |
+| Profile Fixer | `/li-profile` | A [score out of 100](skills/li-profile/rubric.json), then the rewrite | reads your profile |
+| Post Audit | `/li-audit` | Which posts worked, and what to stop | reads your past posts |
+| Humanizer | `/li-human` | Takes the AI out of a draft, scores what is left | |
 
 ## The humanizer
 
